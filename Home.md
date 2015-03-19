@@ -6,6 +6,7 @@ This project is a modded version of Asuswrt-Merlin for Broadcom MIPS RT-N series
 - RT-N12 (not yet tested, no equipment)
 - RT-N10D1 (not yet tested, no equipment)
 + RT-N10PV2 (tested)
+
 ### 8MB flash routers:
 + RT-N10P (tested)
 + RT-N10U, RT-N10U B1 (tested)
@@ -17,12 +18,20 @@ This project is a modded version of Asuswrt-Merlin for Broadcom MIPS RT-N series
 - RT-N12_VP (not yet tested, no equipment)
 + RT-N15U (tested)
 + RT-N53 (tested)
+
 ### 16MB flash routers:
 + RT-N14UHP (tested, with some wifi problems?)
+
 ### 32MB flash routers:
 + RT-N16 (tested)
 
 ## Features in AsusWRT-Merlin-RT-N which are not present in AsusWRT-Merlin
+
+## Firmware Image Binaries
+**Mirror 1:**  ftp://78.25.8.242/pub/ASUS/ASUSWRT_MODDED/
+**Mirror 2:**  ftp://85.198.188.40/pub/ASUS/ASUSWRT_MODDED/
+**Mirror 3:**  ftp://82.207.89.70/pub/ASUS/ASUSWRT_MODDED/
+**Mirror 4:**  ftp://134.249.139.43/pub/ASUS/ASUSWRT_MODDED/
 
 ## Support Forum
 http://www.snbforums.com/threads/fork-asuswrt-merlin-on-broadcom-mips-rt-n-series.18624
