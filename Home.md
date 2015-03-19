@@ -27,11 +27,11 @@ This project is a modded version of Asuswrt-Merlin for Broadcom MIPS RT-N series
 
 ## Features in AsusWRT-Merlin-RT-N which are not present in AsusWRT-Merlin
 
-## Firmware Image Binaries
-**Mirror 1:**  ftp://78.25.8.242/pub/ASUS/ASUSWRT_MODDED/
-**Mirror 2:**  ftp://85.198.188.40/pub/ASUS/ASUSWRT_MODDED/
-**Mirror 3:**  ftp://82.207.89.70/pub/ASUS/ASUSWRT_MODDED/
-**Mirror 4:**  ftp://134.249.139.43/pub/ASUS/ASUSWRT_MODDED/
+## Firmware Image Binaries (and Mirrors)
+1. ftp://78.25.8.242/pub/ASUS/ASUSWRT_MODDED/
+2. ftp://85.198.188.40/pub/ASUS/ASUSWRT_MODDED/
+3. ftp://82.207.89.70/pub/ASUS/ASUSWRT_MODDED/
+4. ftp://134.249.139.43/pub/ASUS/ASUSWRT_MODDED/
 
 ## Support Forum
 http://www.snbforums.com/threads/fork-asuswrt-merlin-on-broadcom-mips-rt-n-series.18624
