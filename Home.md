@@ -26,4 +26,3 @@ This project is a modded version of Asuswrt-Merlin for Broadcom MIPS RT-N series
 
 ## Support Forum
 http://www.snbforums.com/threads/fork-asuswrt-merlin-on-broadcom-mips-rt-n-series.18624
-
