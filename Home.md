@@ -1,13 +1,15 @@
+# {{{ DRAFT }}}
+
 Welcome to the AsusWRT-Merlin-RT-N wiki!
 This project is a modded version of Asuswrt-Merlin for Broadcom MIPS RT-N series.  For wiki on features of Asuswrt-Merlin which are also imported in this project see the [GitHub Asuswrt-Merlin wiki](https://github.com/RMerl/asuswrt-merlin/wiki).  This wiki will focus on features that are unique on AsusWRT-Merlin-RT-N.
 
-## Supported Devices
-### 4MB flash routers:
+#### Supported Device List
+##### 4MB flash routers:
 - RT-N12 (not yet tested, no equipment)
 - RT-N10D1 (not yet tested, no equipment)
 + RT-N10PV2 (tested)
 
-### 8MB flash routers:
+##### 8MB flash routers:
 + RT-N10P (tested)
 + RT-N10U, RT-N10U B1 (tested)
 + RT-N12B1 (tested)
@@ -19,13 +21,15 @@ This project is a modded version of Asuswrt-Merlin for Broadcom MIPS RT-N series
 + RT-N15U (tested)
 + RT-N53 (tested)
 
-### 16MB flash routers:
+##### 16MB flash routers:
 + RT-N14UHP (tested, with some wifi problems?)
 
-### 32MB flash routers:
+##### 32MB flash routers:
 + RT-N16 (tested)
 
 ## Features in AsusWRT-Merlin-RT-N which are not present in AsusWRT-Merlin
+* **RT-N Devices** are supported.  See the above device list.
+* **OpenVPN** is enabled. If JFFS is also enable, then the router will store the OpenVPN keys and certificates in JFFS. The configuration is limited the router storing only one set of server configs and if the router is to be configured as a OpenVPN client to connect to another VPN server, it can only store one set of client keys/certificates.
 
 ## Firmware Image Binaries (and Mirrors)
 1. ftp://78.25.8.242/pub/ASUS/ASUSWRT_MODDED/
