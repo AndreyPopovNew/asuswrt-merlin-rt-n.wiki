@@ -1,6 +1,4 @@
-# {{{ DRAFT }}}
-
-This is a modded version of Asuswrt-Merlin for Broadcom MIPS RT-N series.  For wiki on features of Asuswrt-Merlin which are also imported in this project see the [GitHub Asuswrt-Merlin wiki](https://github.com/RMerl/asuswrt-merlin/wiki).  The wiki page here for this project will focus on features that are unique on AsusWRT-Merlin-RT-N.
+AsusWRT-Merlin-RT-N is a modded version of Asuswrt-Merlin for Broadcom MIPS RT-N series.  For wiki on features of Asuswrt-Merlin which are also imported in this project see the [GitHub Asuswrt-Merlin wiki](https://github.com/RMerl/asuswrt-merlin/wiki).  The wiki here for this project will focus on features that are unique on AsusWRT-Merlin-RT-N.
 
 * [Download and Install](https://github.com/AndreyPopovNew/asuswrt-merlin-rt-n/wiki/Download-and-Install)
 * [Supported Device List](https://github.com/AndreyPopovNew/asuswrt-merlin-rt-n/wiki/Supported-Device-List)
