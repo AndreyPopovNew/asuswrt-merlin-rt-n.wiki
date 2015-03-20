@@ -3,7 +3,7 @@ There are typically two versions of the firmware for each supported model.  One 
 
 Look for the latest stable "mod" in one of the download mirrors.  For production environment it is highly suggested to review the changelog as well as the community feedback (Support Forum) on stability of the version you are downloading.
 
-##### Features that require the external webkit
+##### Features that require the external webkit:
 * RT-N10U - All USB features: Samba, FTP, NFS, AiCloud, OpenVPN, TOR
 * RT-N14UHP - AiCloud , OpenVPN , TOR
 * RT-N15U - All USB features: Samba, FTP, NFS, AiCloud, OpenVPN, TOR
