@@ -2,32 +2,9 @@
 
 This is a modded version of Asuswrt-Merlin for Broadcom MIPS RT-N series.  For wiki on features of Asuswrt-Merlin which are also imported in this project see the [GitHub Asuswrt-Merlin wiki](https://github.com/RMerl/asuswrt-merlin/wiki).  The wiki page here for this project will focus on features that are unique on AsusWRT-Merlin-RT-N.
 
-## Firmware Image Binaries (and Mirrors)
-See the [Download and Install](https://github.com/AndreyPopovNew/asuswrt-merlin-rt-n/wiki/Download-and-Install) page.
+* [Download and Install](https://github.com/AndreyPopovNew/asuswrt-merlin-rt-n/wiki/Download-and-Install)
+* [Supported Device List](https://github.com/AndreyPopovNew/asuswrt-merlin-rt-n/wiki/Supported-Device-List)
 
-#### Supported Device List
-##### 4MB flash routers:
-- RT-N12 (not yet tested, no equipment)
-- RT-N10D1 (not yet tested, no equipment)
-+ RT-N10PV2 (tested)
-
-##### 8MB flash routers:
-+ RT-N10P (tested)
-+ RT-N10U, RT-N10U B1 (tested)
-+ RT-N12B1 (tested)
-- RT-N12C1 (not yet tested, no equipment)
-- RT-N12D1 (tested, with some wifi problems?)
-- RT-N12HP (not yet tested, no equipment)
-- RT-N12HP_B1 (not yet tested, no equipment)
-- RT-N12_VP (not yet tested, no equipment)
-+ RT-N15U (tested)
-+ RT-N53 (tested)
-
-##### 16MB flash routers:
-+ RT-N14UHP (tested, with some wifi problems?)
-
-##### 32MB flash routers:
-+ RT-N16 (tested)
 
 ## Features in AsusWRT-Merlin-RT-N which are not present in AsusWRT-Merlin
 * **RT-N Devices** are supported.  See the above device list.
