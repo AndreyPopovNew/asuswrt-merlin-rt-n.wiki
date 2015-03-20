@@ -6,7 +6,7 @@ This is a modded version of Asuswrt-Merlin for Broadcom MIPS RT-N series.  For w
 * [Supported Device List](https://github.com/AndreyPopovNew/asuswrt-merlin-rt-n/wiki/Supported-Device-List)
 
 
-## Features in AsusWRT-Merlin-RT-N which are not present in AsusWRT-Merlin
+### Features in AsusWRT-Merlin-RT-N which are not present in AsusWRT-Merlin
 * **RT-N Devices** are supported.  See the supported device list page for more details.
 * **OpenVPN** is enabled. If JFFS is also enable, then the router will store the OpenVPN keys and certificates in JFFS. The configuration is limited the router storing only one set of server configs and if the router is to be configured as a OpenVPN client to connect to another VPN server, it can only store one set of client keys/certificates.
 * **SSH keys storage** in JFFS if JFFS is enabled
