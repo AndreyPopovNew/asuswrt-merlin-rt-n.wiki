@@ -11,6 +11,7 @@ AsusWRT-Merlin-RT-N is a modded version of Asuswrt-Merlin for Broadcom MIPS RT-N
 * **Swap file management** if JFFS is enabled
 * **Cron table support** in JFFS and its exposure in the Administration page.
 * **Detection of other ports** in Tools Sysinfo
+* **PPTP Remote Gateway Default** option when the router is configured as a PPTP VPN Client. With Asuswrt-merlin router as a PPTP VPN client will have all of its requests from systems on the local network routed to the external PPTP VPN server. The routed requests to the external vpn server include requests for the internet. In the Asuswrt-Merlin-RT-N, when the router is configured as a PPTP VPN client, you have the option to set the remote gateway as the default or not.  If the remote gateway is not set as the default internet requests will not be sent to the external PPTP VPN server, instead the router will continue to route the local internet requests to the local ISP. The benefit of this feature is that you can securely link multiple LANs over PPTP VPN for the local network requests without degrading the performance of general internet requests.
 
 ## Support Forum
 http://www.snbforums.com/threads/fork-asuswrt-merlin-on-broadcom-mips-rt-n-series.18624
